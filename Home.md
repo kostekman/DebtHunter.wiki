@@ -56,15 +56,16 @@ Connection with PayU to automatically pay the debt.
 Each cycle should be 100% unit test covered. (TDD preferably)
 
 ##Technologies to be used:
-	Hibernate
-	Spring
-	AndroidSDK
-	PostgreSQL(or other free db engine)
-	JavaScript	
-	HTML(5?)
-	CSS
-	Maven
-	GitHub
+	* Hibernate
+	* Spring
+	* AndroidSDK
+	* PostgreSQL(or other free db engine)
+	* JavaScript	
+	* HTML(5?)
+	* CSS
+        * RestAPI
+	* Maven
+	* GitHub
 	
 	Create documentation for API.
 	
