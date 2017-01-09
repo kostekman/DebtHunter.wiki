@@ -1,10 +1,10 @@
-## General purposes of the program:
+##General purposes of the program:
 
 Group of ppl wants to synchronize their spendings on one thing,
 
 User want to keep track of his debtors.
 
-## Use cases:
+##Use cases:
 
 Add debt
 
@@ -20,7 +20,7 @@ Add needed product
 
 Send a payment reminder -> preferably via FB
 
-## Interesting functionalities:
+##Interesting functionalities:
 
 Face recoginition -> make a photo, write amount on it, automatically detect and add debt if debtor known, if not ask to add him to list.
 
@@ -32,19 +32,19 @@ Connection with PayU to automatically pay the debt.
 
 
 ##Modules:
-Package -> description
-	Beans -> classes connected with logic, very simple(Person, DebtEntry, Group, ItemNeeded)
-	Core -> logic of application, fullfilling use cases
-	db -> db configuration if needed(may use hibernate)
-	GUI -> simple gui for testing 
-	clientmanager -> dealing with clients, to think through
+#Package -> description
+* Beans -> classes connected with logic, very simple(Person, DebtEntry, Group, ItemNeeded)
+* Core -> logic of application, fullfilling use cases
+* db -> db configuration if needed(may use hibernate)
+* GUI -> simple gui for testing 
+* clientmanager -> dealing with clients, to think through
 	
-## Would need:
+##Would need:
 	FB integration
 	FaceAnalysys module integration
 	Android gui, web gui
 	
-## Cycle of implementation:
+##Cycle of implementation:
 
 1. Beans with hibernate integration
 2. Logic for proper bean manipulating
@@ -55,7 +55,7 @@ Package -> description
 
 Each cycle should be 100% unit test covered. (TDD preferably)
 
-## Technologies to be used:
+##Technologies to be used:
 	Hibernate
 	Spring
 	AndroidSDK
