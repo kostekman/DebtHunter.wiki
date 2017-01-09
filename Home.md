@@ -61,7 +61,7 @@ Each cycle should be 100% unit test covered. (TDD preferably)
 	AndroidSDK
 	PostgreSQL(or other free db engine)
 	JavaScript	
-	HTML(5?)
+	HTML 5
 	CSS
 	RestAPI
 	Maven
