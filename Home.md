@@ -32,7 +32,7 @@ Connection with PayU to automatically pay the debt.
 
 
 ##Modules:
-#Package -> description
+###Package -> description
 * Beans -> classes connected with logic, very simple(Person, DebtEntry, Group, ItemNeeded)
 * Core -> logic of application, fullfilling use cases
 * db -> db configuration if needed(may use hibernate)
